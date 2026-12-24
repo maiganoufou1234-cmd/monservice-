@@ -1,0 +1,24 @@
+VISTA — BOUTIQUE MULTIPAGES
+
+CONTENU
+- index.html : accueil
+- digital.html : produits digitaux
+- livres.html : bibliothèque des 6 PDF
+- produits.html : catalogue produits
+- formations.html : catalogue de formations (à valider)
+- paiement.html : informations de paiement mobile
+- livres-pdf/ : les 6 fichiers PDF
+- style.css, script.js, assistant.js
+
+INSTALLATION GITHUB PAGES
+1. Décompresser cette archive.
+2. Dans le dépôt GitHub, remplacer les fichiers HTML/CSS/JS par ceux de cette archive.
+3. Ajouter le dossier livres-pdf et ses six PDF.
+4. Garder tous ces fichiers au même niveau que index.html, sauf les PDF qui restent dans livres-pdf/.
+5. Vérifier le site après quelques minutes.
+
+À CONFIGURER AVANT VENTE
+- Le catalogue produits et les formations sont des exemples de rubriques ; confirmer les articles, prix, stocks, tarifs et dates.
+- Le paiement automatique n'est pas encore connecté. La page propose une demande de coordonnées officielles par WhatsApp ; ne pas annoncer de paiement intégré avant raccordement d'un prestataire marchand.
+- L'assistant présent est un prototype de réponses guidées, pas un modèle IA connecté. Pour une vraie IA, il faut un service backend/API sécurisé ; ne jamais mettre une clé API dans les fichiers publics GitHub.
+- WhatsApp VISTA configuré : +226 55 32 55 30.
