@@ -1,0 +1,29 @@
+VISTA — SITE EN 4 PAGES INDÉPENDANTES
+
+Fichiers à déposer à la racine du dépôt GitHub Pages :
+- index.html       : accueil
+- digital.html     : produits digitaux
+- livres.html      : œuvres et bibliothèque
+- produits.html    : boutique de produits physiques
+- style.css        : design commun VISTA
+- script.js        : recherche, filtres et année automatique
+
+INSTALLATION DEPUIS UN TÉLÉPHONE
+1. Ouvrir le dépôt GitHub qui publie le site VISTA.
+2. Ajouter/remplacer chacun des 6 fichiers ci-dessus à la racine du dépôt.
+3. Valider les modifications avec Commit changes.
+4. Attendre la publication GitHub Pages, puis recharger le site.
+
+NAVIGATION
+Le menu inférieur reste visible sur les quatre pages. Chaque onglet ouvre un fichier HTML distinct.
+La page d'accueil est index.html, les autres pages sont digital.html, livres.html et produits.html.
+
+IDENTITÉ ET COORDONNÉES CONSERVÉES
+- Nom : VISTA
+- Palette : bleu nuit #101b35 et doré #e7b85c, avec les tons associés
+- WhatsApp : +226 55 32 55 30
+- Adresse affichée : Bassinko, Ouagadougou, Burkina Faso
+
+IMPORTANT
+Les prix ne sont pas affichés, car ils doivent être confirmés. Les visuels de produits sont des illustrations graphiques de catégories, pas des photos réelles. La rubrique livres et le catalogue digital sont prêts à recevoir les titres, descriptions, couvertures, fichiers et prix réels.
+Le site reste statique sur GitHub Pages : les commandes sont envoyées sur WhatsApp. Un panier avec paiement intégré et un espace administrateur nécessitent une solution serveur et une configuration supplémentaires.
